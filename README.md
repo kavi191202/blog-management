@@ -70,7 +70,7 @@ DB_NAME=blog_management
 
 ```text
 blog-management/
-├── src/
+├── app/
 ├── public/
 ├── config/
 ├── README.md
